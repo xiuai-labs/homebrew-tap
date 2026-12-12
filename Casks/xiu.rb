@@ -1,6 +1,6 @@
 cask "xiu" do
-  version "0.4.0-alpha.24"
-  sha256 "318bd190df57948d45087a1da515e13c386f6b3e6893788d5a04882cde28cc47"
+  version "0.4.0-alpha.25"
+  sha256 "2e4f5a823bf9811b7ea8582462be2f94ca828e5c165f9b806b4f9d1572cf1ee8"
 
   url "https://cli.xiu.ai/desktop/alpha/v#{version}/XIU_#{version}_aarch64.dmg"
   name "XIU"
