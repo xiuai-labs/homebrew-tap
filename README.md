@@ -34,5 +34,5 @@ brew uninstall --cask xiuai-labs/tap/xiu
 - Product page: https://xiu.ai/integrations
 - Documentation: https://docs.xiu.ai/en/router/integrations/
 - Starter configs: https://github.com/xiuai-labs/xiu-examples
-- Route & zero-injection checker CLI: https://github.com/xiuai-labs/api-route-check
+- Open-source LLM API authenticity verifier: https://github.com/xiuai-labs/api-verify (online checker: https://xiu.ai/verify)
 - Issues & feedback: open an issue in this repository or contact `contact@xiu.ai`
