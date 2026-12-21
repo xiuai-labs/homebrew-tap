@@ -1,5 +1,7 @@
 # XiuAI Homebrew Tap
 
+**English** | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [Русский](./README.ru.md)
+
 Official Homebrew tap for **[XIU](https://xiu.ai/integrations)** — a macOS desktop app built and maintained by XiuAI to connect and switch AI coding agent apps (Claude Code, Codex, and more) with automatic config backups and restore.
 
 ## Install (macOS Apple Silicon, macOS 12+)
